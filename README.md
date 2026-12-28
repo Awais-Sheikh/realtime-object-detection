@@ -31,4 +31,4 @@ python detect.py --source video.mp4 --save out.mp4
 - Left/center/right is image position, not real distance.
 
 ## Credits
-Uses [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) (AGPL-3.0). Code written with AI assistance.
+Uses [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics) (AGPL-3.0).
