@@ -23,8 +23,11 @@ python detect.py --source video.mp4 --save out.mp4
 ## Demo
 ![Detection demo](demo.png)
 
+![Second demo](demo2.png)
+
 ## Limitations
 - Detects only COCO classes.
+- Can give false detections in poor lighting (for example, a face was once labelled "cat").
 - Left/center/right is image position, not real distance.
 
 ## Credits
