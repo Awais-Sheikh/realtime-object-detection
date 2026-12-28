@@ -20,6 +20,18 @@ python detect.py --source video.mp4 --save out.mp4
 |---|---|---|---|
 | Laptop (Intel Core i5-1235U) | yolov8n | 4046 | 14.6 |
 
+## Model comparison
+Both models processed the same 200 webcam frames on a laptop CPU (Intel Core i5-1235U).
+
+| Model | Speed (FPS) | Detections per frame |
+|---|---|---|
+| YOLOv8n | 7.2 | 1.86 |
+| YOLOv8s | 2.9 | 1.37 |
+
+YOLOv8n was about 2.5 times faster, which matters for a robot that must react quickly. Detections per frame is a count, not accuracy: no ground-truth labels were used. Run `python benchmark.py` to reproduce.
+
+FPS depends on laptop load and power settings, so it differs from the live run above.
+
 ## Demo
 ![Detection demo](demo.png)
 
